@@ -18,6 +18,7 @@
   --violet: #a98bff;
   --violet-soft: #c9b6ff;
   --pink: #ff6fb5;
+  --beige: #CFC7B8;
   --lime: #d9ff4f;
   --lime-ink: #1a2200;
   --magenta: #e879f9;
@@ -54,6 +55,8 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+   --bg: #080817;
+        --bg-secondary: #11112b;
 }
 
 @theme inline {
@@ -101,8 +104,20 @@
 }
 
 body {
-  background: var(--ink-900);
-}
+background: #080817;
+		color: #f8fafc;
+		background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(124, 58, 237, 0.25),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(236, 72, 153, 0.18),
+            transparent 30%
+        ),
+        #080817;}
 
 @theme {
   --animate-blink: blink 0.8s steps(1, end) infinite;
@@ -131,6 +146,7 @@ body {
 }
 
 .animate-marquee {}
+
 /* ---break---*/
 .dark {
   --background: oklch(0.145 0 0);

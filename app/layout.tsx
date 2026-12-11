@@ -17,7 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="es" className={cn("font-sans", geist.variable)}
     >
-      <body>
+      <body suppressHydrationWarning>
         <Navbar />
         {children}
         <Spacebar />
